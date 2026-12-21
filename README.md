@@ -22,7 +22,7 @@ Notation follows *Modern Robotics* (Lynch & Park). The sheets also cross-referen
 | 6 | Product of exponentials vs DH | [watch](https://youtu.be/fDeNIm7O7NA) · [FR](https://youtu.be/iAa7jWp8ECs) | [PDF](episodes/06-product-of-exponentials-vs-dh/sheet.pdf) | [ipynb](episodes/06-product-of-exponentials-vs-dh/notebook.ipynb) |
 | 7 | Inverse kinematics: 2-link arm, atan2 & Newton–Raphson | [watch](https://youtu.be/gDBM6UlxhCc) · [FR](https://youtu.be/uqY2MuLVZZM) | [PDF](episodes/07-inverse-kinematics/sheet.pdf) | [ipynb](episodes/07-inverse-kinematics/notebook.ipynb) |
 | 8 | Jacobians, singularities & τ = Jᵀ F | [watch](https://youtu.be/9m53mF9sv9o) · [FR](https://youtu.be/ZSpy6UEldHg) | [PDF](episodes/08-jacobians/sheet.pdf) | [ipynb](episodes/08-jacobians/notebook.ipynb) |
-| S1 | Robot + RGB-D camera: hand–eye calibration, sync & visual servoing | [watch](https://youtu.be/ShvnOghjI0g) · [FR](https://youtu.be/hGY5AZA4mdM) | [PDF](episodes/S1-robot-and-rgbd-camera/sheet.pdf) | [ipynb](episodes/S1-robot-and-rgbd-camera/notebook.ipynb) |
+| S1 | Robot + RGB-D camera: hand–eye calibration, sync & visual servoing | [watch](https://youtu.be/gurHjuwTl9Y) · [FR](https://youtu.be/hGY5AZA4mdM) | [PDF](episodes/S1-robot-and-rgbd-camera/sheet.pdf) | [ipynb](episodes/S1-robot-and-rgbd-camera/notebook.ipynb) |
 | S2 | How humanoid robots balance: ZMP, capture point & the inverted pendulum | [watch](https://youtu.be/QsRQedzg7MQ) · [FR](https://youtu.be/rmHKRHgMD-o) | [PDF](episodes/S2-humanoid-balance-zmp/sheet.pdf) | [ipynb](episodes/S2-humanoid-balance-zmp/notebook.ipynb) |
 
 ## Solved problems
