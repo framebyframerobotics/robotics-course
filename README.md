@@ -34,6 +34,10 @@ Python code that checks every answer in the solved-problem videos.
 | DH parameters: 5 solved problems (2R, SCARA, 3R, RRRP, 6-axis) | [watch](https://youtu.be/HPoo4ixoUxc) · [FR](https://youtu.be/dVgeco2BBqQ) | [dh_solutions.py](solved-problems/dh-parameters-5-problems/dh_solutions.py) |
 | LQR control: balancing an inverted pendulum | [watch](https://youtu.be/xyXekRr8J1g) · [FR](https://youtu.be/wy6sQ6T4g9g) (public from 22 Dec 2026) | [lqr_solutions.py](solved-problems/lqr-inverted-pendulum/lqr_solutions.py) |
 
+## Exam Pack (50 extra problems with full solutions)
+
+Want more practice before an exam? The **[Robotics Exam Pack](https://payhip.com/b/42U3X)** has 50 new exam-style problems (DOF, rotations, quaternions, transforms, DH, product of exponentials, IK, Jacobians, PID, LQR) with step-by-step solutions, every answer checked in Python. There is a free 5-problem preview on the page. It also supports the channel, which keeps everything in this repository free.
+
 ## Run the notebooks
 
 **In the browser:** open any notebook on GitHub and click "Open in Colab" (or upload it to [Google Colab](https://colab.research.google.com/)). Nothing to install.
@@ -57,4 +61,4 @@ Open an issue here, or ask in the comments under the video. We answer there.
 
 ### En français
 
-Fiches de formules et notebooks Python gratuits pour la chaîne **Frame by Frame Robotics** : un cours de robotique animé pour la licence et le master. Chaque dossier `episodes/` contient la fiche (`sheet.pdf`) et le notebook (`notebook.ipynb`) de l'épisode. Les vidéos françaises sont dans la playlist [Niveau 1](https://www.youtube.com/playlist?list=PLB-TOQq2H9tw). Fiches en anglais pour l'instant.
+Fiches de formules et notebooks Python gratuits pour la chaîne **Frame by Frame Robotics** : un cours de robotique animé pour la licence et le master. Chaque dossier `episodes/` contient la fiche (`sheet.pdf`) et le notebook (`notebook.ipynb`) de l'épisode. Les vidéos françaises sont dans la playlist [Niveau 1](https://www.youtube.com/playlist?list=PLB-TOQq2H9tw). Fiches en anglais pour l'instant. Pour s'entraîner davantage : le [Pack d'examen](https://payhip.com/b/42U3X), 50 exercices corrigés pas à pas (aperçu gratuit).
