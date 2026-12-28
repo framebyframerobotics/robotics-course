@@ -10,6 +10,8 @@ Notation follows *Modern Robotics* (Lynch & Park). The sheets also cross-referen
 
 **Playlists:** [Level 1 (English)](https://www.youtube.com/playlist?list=PLVlDDYGjaGek) · [Niveau 1 (en français)](https://www.youtube.com/playlist?list=PLB-TOQq2H9tw)
 
+**Find us:** [YouTube](https://www.youtube.com/@FrameByFrameRobotics) · [TikTok (Shorts)](https://www.tiktok.com/@framebyframerobotics) · [Exam Pack](https://payhip.com/b/42U3X) · [Buy Me a Coffee (memberships)](https://buymeacoffee.com/framebyframerobotics)
+
 ## Episodes
 
 | # | Topic | Video | Sheet | Notebook |
