@@ -36,7 +36,7 @@ Python code that checks every answer in the solved-problem videos.
 
 ## Exam Pack (50 extra problems with full solutions)
 
-Want more practice before an exam? The **[Robotics Exam Pack](https://payhip.com/b/42U3X)** has 50 new exam-style problems (DOF, rotations, quaternions, transforms, DH, product of exponentials, IK, Jacobians, PID, LQR) with step-by-step solutions, every answer checked in Python. There is a free 5-problem preview on the page. It also supports the channel, which keeps everything in this repository free.
+Want more practice before an exam? The **[Robotics Exam Pack](https://payhip.com/b/42U3X)** has 50 new exam-style problems (DOF, rotations, quaternions, transforms, DH, product of exponentials, IK, Jacobians, PID, LQR) with step-by-step solutions, every answer checked in Python. There is a free 5-problem preview on the page. It also supports the channel, which keeps everything in this repository free. You can also [buy us a coffee](https://buymeacoffee.com/framebyframerobotics).
 
 ## Run the notebooks
 
