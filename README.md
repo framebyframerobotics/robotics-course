@@ -28,6 +28,7 @@ Notation follows *Modern Robotics* (Lynch & Park). The sheets also cross-referen
 | S2 | How humanoid robots balance: ZMP, capture point & the inverted pendulum | [watch](https://youtu.be/QsRQedzg7MQ) · [FR](https://youtu.be/rmHKRHgMD-o) | [PDF](episodes/S2-humanoid-balance-zmp/sheet.pdf) | [ipynb](episodes/S2-humanoid-balance-zmp/notebook.ipynb) |
 | Kalman | Kalman filter explained visually: how robots decide what to believe | [watch](https://youtu.be/LWrMkpEPY3U) · [FR](https://youtu.be/BEUVAKuUDGc) | – | [ipynb](episodes/kalman-filter/notebook.ipynb) |
 | PID | PID tuning explained: why this drone hits the ceiling | video coming soon | – | [ipynb](episodes/pid-drone/notebook.ipynb) |
+| MPC | Model predictive control explained: why this robot drives off the edge | video coming soon | – | [ipynb](episodes/mpc/notebook.ipynb) |
 
 ## Solved problems
 
