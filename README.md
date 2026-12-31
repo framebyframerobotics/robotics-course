@@ -26,7 +26,8 @@ Notation follows *Modern Robotics* (Lynch & Park). The sheets also cross-referen
 | 8 | Jacobians, singularities & τ = Jᵀ F | [watch](https://youtu.be/9m53mF9sv9o) · [FR](https://youtu.be/ZSpy6UEldHg) | [PDF](episodes/08-jacobians/sheet.pdf) | [ipynb](episodes/08-jacobians/notebook.ipynb) |
 | S1 | Robot + RGB-D camera: hand–eye calibration, sync & visual servoing | [watch](https://youtu.be/gurHjuwTl9Y) · [FR](https://youtu.be/hGY5AZA4mdM) | [PDF](episodes/S1-robot-and-rgbd-camera/sheet.pdf) | [ipynb](episodes/S1-robot-and-rgbd-camera/notebook.ipynb) |
 | S2 | How humanoid robots balance: ZMP, capture point & the inverted pendulum | [watch](https://youtu.be/QsRQedzg7MQ) · [FR](https://youtu.be/rmHKRHgMD-o) | [PDF](episodes/S2-humanoid-balance-zmp/sheet.pdf) | [ipynb](episodes/S2-humanoid-balance-zmp/notebook.ipynb) |
-| Kalman | Kalman filter explained visually: how robots decide what to believe | [watch](https://youtu.be/LWrMkpEPY3U) · [FR](https://youtu.be/BEUVAKuUDGc) (public from 30 Dec 2026, 18:00) | – | [ipynb](episodes/kalman-filter/notebook.ipynb) |
+| Kalman | Kalman filter explained visually: how robots decide what to believe | [watch](https://youtu.be/LWrMkpEPY3U) · [FR](https://youtu.be/BEUVAKuUDGc) | – | [ipynb](episodes/kalman-filter/notebook.ipynb) |
+| PID | PID tuning explained: why this drone hits the ceiling | video coming soon | – | [ipynb](episodes/pid-drone/notebook.ipynb) |
 
 ## Solved problems
 
@@ -35,7 +36,7 @@ Python code that checks every answer in the solved-problem videos.
 | Topic | Video | Code |
 |---|---|---|
 | DH parameters: 5 solved problems (2R, SCARA, 3R, RRRP, 6-axis) | [watch](https://youtu.be/HPoo4ixoUxc) · [FR](https://youtu.be/dVgeco2BBqQ) | [dh_solutions.py](solved-problems/dh-parameters-5-problems/dh_solutions.py) |
-| LQR control: balancing an inverted pendulum | [watch](https://youtu.be/xyXekRr8J1g) · [FR](https://youtu.be/wy6sQ6T4g9g) (public from 22 Dec 2026) | [lqr_solutions.py](solved-problems/lqr-inverted-pendulum/lqr_solutions.py) |
+| LQR control: balancing an inverted pendulum | [watch](https://youtu.be/xyXekRr8J1g) · [FR](https://youtu.be/wy6sQ6T4g9g) | [lqr_solutions.py](solved-problems/lqr-inverted-pendulum/lqr_solutions.py) |
 
 ## Exam Pack (50 extra problems with full solutions)
 
