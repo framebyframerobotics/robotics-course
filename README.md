@@ -66,4 +66,4 @@ Open an issue here, or ask in the comments under the video. We answer there.
 
 ### En français
 
-Fiches de formules et notebooks Python gratuits pour la chaîne **Frame by Frame Robotics** : un cours de robotique animé pour la licence et le master. Chaque dossier `episodes/` contient la fiche (`sheet.pdf`) et le notebook (`notebook.ipynb`) de l'épisode. Les vidéos françaises sont dans la playlist [Niveau 1](https://www.youtube.com/playlist?list=PLB-TOQq2H9tw). Fiches en anglais pour l'instant. Pour s'entraîner davantage : le [Pack d'examen](https://payhip.com/b/42U3X), 50 exercices corrigés pas à pas (aperçu gratuit).
+Fiches de formules et notebooks Python gratuits pour la chaîne **Frame by Frame Robotics** : un cours de robotique animé pour la licence et le master. Chaque dossier `episodes/` contient la fiche (`sheet.pdf`) et le notebook (`notebook.ipynb`) de l'épisode. Les vidéos françaises sont dans la playlist [Niveau 1](https://www.youtube.com/playlist?list=PLB-TOQq2H9tw). Fiches en anglais pour l'instant. Pour s'entraîner davantage : le [Pack d'examen](https://payhip.com/b/53LHo), 50 exercices corrigés pas à pas, en français (aperçu gratuit).
